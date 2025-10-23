@@ -1,0 +1,83 @@
+[
+    {
+      "name": "Villars Maître Chocolatier",
+      "sector": "Food & Beverage",
+      "website": "https://www.villars.com",
+      "countries": ["Germany", "France", "UK", "Japan", "USA", "UAE"],
+      "location": {"lat": 46.8007, "lng": 7.1527, "city": "Fribourg"},
+      "international_activity": "Villars exporte ses chocolats suisses dans plus de 30 pays et incarne le savoir-faire fribourgeois à travers une image premium du chocolat suisse."
+    },
+    {
+      "name": "Cremo SA",
+      "sector": "Dairy Products",
+      "website": "https://www.cremo.ch",
+      "countries": ["Germany", "Austria", "Italy", "France"],
+      "location": {"lat": 46.8007, "lng": 7.1527, "city": "Fribourg"},
+      "international_activity": "Cremo, l’un des principaux producteurs laitiers suisses, exporte ses fromages et produits laitiers vers plusieurs pays européens, en valorisant la qualité des produits régionaux."
+    },
+    {
+      "name": "Saia-Burgess Controls AG",
+      "sector": "Industrial Automation",
+      "website": "https://www.saia-pcd.com",
+      "countries": ["Germany", "Italy", "Spain", "Netherlands", "UK", "USA"],
+      "location": {"lat": 46.9265, "lng": 7.1118, "city": "Morat"},
+      "international_activity": "Saia-Burgess Controls développe des solutions d’automatisation et d’énergie intelligentes exportées dans le monde entier, contribuant à la transformation numérique de l’industrie."
+    },
+    {
+      "name": "Gruyère AOP",
+      "sector": "Food & Beverage",
+      "website": "https://www.gruyere.com",
+      "countries": ["Germany", "France", "USA", "UK", "Japan", "Belgium", "Spain", "Australia"],
+      "location": {"lat": 46.5833, "lng": 7.0833, "city": "Gruyères"},
+      "international_activity": "Le Gruyère AOP est un ambassadeur culinaire du canton, reconnu mondialement pour sa qualité et son authenticité, avec une forte présence sur les marchés européens et asiatiques."
+    },
+    {
+      "name": "Groupe E",
+      "sector": "Energy & Services",
+      "website": "https://www.groupe-e.ch",
+      "countries": ["France", "Germany", "Italy"],
+      "location": {"lat": 46.7960, "lng": 7.1500, "city": "Granges-Paccot"},
+      "international_activity": "Groupe E développe des solutions énergétiques durables et collabore avec des partenaires européens pour promouvoir la transition énergétique et les technologies vertes."
+    },
+    {
+      "name": "Oristar SA",
+      "sector": "Precision Engineering",
+      "website": "https://www.oristar.ch",
+      "countries": ["Germany", "USA", "China", "Japan", "France"],
+      "location": {"lat": 46.8007, "lng": 7.1527, "city": "Fribourg"},
+      "international_activity": "Oristar SA est spécialisée dans la mécanique de précision et fournit des composants à des entreprises internationales de haute technologie."
+    },
+    {
+      "name": "Sottas SA",
+      "sector": "Construction Materials",
+      "website": "https://www.sottas.ch",
+      "countries": ["France", "Germany", "Austria", "Italy"],
+      "location": {"lat": 46.7925, "lng": 7.1353, "city": "Bulle"},
+      "international_activity": "Sottas SA conçoit et fabrique des structures métalliques innovantes, exportées dans plusieurs pays européens pour des projets d’infrastructure et d’architecture."
+    },
+    {
+      "name": "Meggitt SA",
+      "sector": "Aerospace",
+      "website": "https://www.meggitt.com",
+      "countries": ["UK", "USA", "France", "Singapore", "Germany"],
+      "location": {"lat": 46.7820, "lng": 7.1480, "city": "Fribourg"},
+      "international_activity": "Meggitt SA conçoit des composants pour l’aéronautique et collabore avec de grands acteurs mondiaux, renforçant la présence fribourgeoise dans l’industrie aéronautique internationale."
+    },
+    {
+      "name": "Biopôle Fribourg",
+      "sector": "Biotechnology",
+      "website": "https://www.biopole-fribourg.ch",
+      "countries": ["USA", "Germany", "UK", "France", "Belgium"],
+      "location": {"lat": 46.7770, "lng": 7.1430, "city": "Marly"},
+      "international_activity": "Biopôle Fribourg regroupe des startups et des laboratoires actifs dans la recherche biomédicale, favorisant les collaborations scientifiques internationales."
+    },
+    {
+      "name": "Polyright SA",
+      "sector": "Plastics & Materials",
+      "website": "https://www.polyright.ch",
+      "countries": ["Germany", "France", "Italy", "Belgium", "Netherlands"],
+      "location": {"lat": 46.8007, "lng": 7.1527, "city": "Fribourg"},
+      "international_activity": "Polyright développe des solutions d’identification et de gestion intelligente utilisées dans plusieurs pays européens, combinant innovation et durabilité."
+    }
+  ]
+  
